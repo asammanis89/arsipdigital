@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Tampilan Situs · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <div class="page-header"><div><h1>Tampilan Situs</h1><p class="lead-sm">Ganti foto dan teks di halaman masuk.</p></div>
+        <div class="d-flex flex-wrap gap-2"><a class="btn btn-light" href="/"><i class="bi bi-eye me-1" aria-hidden="true"></i>Lihat hasil</a>
+        <button type="button" class="btn btn-outline-ink" id="reset-site"><i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i>Kembalikan ke bawaan</button></div></div>
+      <div class="alert alert-info alert-note small" role="note"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Perubahan di halaman ini hanya tersimpan di browser Anda. Pengunjung lain tetap melihat tampilan bawaan.</div>
+      <div class="row g-3">
+        <div class="col-lg-7"><div class="card h-100">
+          <div class="card-header"><i class="bi bi-image" aria-hidden="true"></i>Foto halaman masuk</div>
+          <div class="card-body">
+            <img class="preview-img rounded-3 mb-3" id="banner-preview" src="/img/shelves.webp" alt="Pratinjau foto halaman masuk" width="800" height="450" />
+            <div class="dropzone" id="banner-drop">
+              <i class="bi bi-cloud-arrow-up fs-2 text-primary d-block mb-1" aria-hidden="true"></i>
+              <p class="mb-3">Seret foto ke sini, atau pilih dari perangkat Anda.</p>
+              <div class="text-start mx-auto" style="max-width: 26rem">
+                <label class="form-label" for="banner-file">Pilih foto</label>
+                <input class="form-control" type="file" id="banner-file" name="banner" accept="image/jpeg,image/png,image/webp" aria-describedby="banner-file-help banner-file-error" />
+                <div class="invalid-feedback" id="banner-file-error"></div>
+                <div class="form-text" id="banner-file-help">JPG, PNG, atau WebP, maksimal 2 MB. Foto tegak atau lebar (mis. 1600 × 1000 piksel) sama-sama pas.</div>
+              </div>
+            </div>
+          </div>
+        </div></div>
+        <div class="col-lg-5"><form class="card h-100" id="text-form" novalidate>
+          <div class="card-header"><i class="bi bi-fonts" aria-hidden="true"></i>Teks halaman masuk</div>
+          <div class="card-body">
+            <div class="mb-3"><label class="form-label" for="hero_title">Judul</label><input class="form-control" id="hero_title" name="hero_title" placeholder="Arsip kantor tertata, mudah dicari, aman dipinjam." aria-describedby="text-help" /></div>
+            <div class="mb-3"><label class="form-label" for="hero_text">Keterangan</label><textarea class="form-control" id="hero_text" name="hero_text" rows="4" placeholder="Simulasi pengelolaan arsip dan dokumen: kode klasifikasi, versi berkas, riwayat perubahan, dan peminjaman dengan persetujuan. Semua arsip di sini adalah data sintetis untuk Kabupaten Contoh (fiktif)." aria-describedby="text-help"></textarea></div>
+            <div class="form-text" id="text-help">Biarkan kosong untuk memakai teks bawaan.</div>
+          </div>
+          <div class="card-footer bg-transparent text-end"><button type="submit" class="btn btn-primary" id="text-submit">Simpan teks</button></div>
+        </form></div>
+      </div>
+    </div>
+    <script type="module" src="/src/client/pages/site.ts"></script>
+  </body>
+</html>

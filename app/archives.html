@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Arsip · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <div class="page-header"><div><h1>Arsip</h1><p class="lead-sm" id="list-sub">Daftar arsip yang dapat Anda lihat.</p></div>
+        <a class="btn btn-primary" id="new-archive" href="/app/archive-form.html"><i class="bi bi-plus-lg me-1" aria-hidden="true"></i>Arsip Baru</a></div>
+      <div class="card mb-3"><div class="card-body"><form id="filters" class="row g-2 align-items-end filter-bar" role="search" aria-label="Saring arsip">
+        <div class="col-12 col-lg-4"><label class="form-label" for="f-q">Kata kunci</label><input type="search" class="form-control" id="f-q" name="q" maxlength="100" placeholder="Kode, judul, deskripsi, atau lokasi" /></div>
+        <div class="col-6 col-md-4 col-lg-2"><label class="form-label" for="f-classification">Klasifikasi</label><select class="form-select" id="f-classification" name="classification_id"></select></div>
+        <div class="col-6 col-md-4 col-lg-2"><label class="form-label" for="f-unit">Unit</label><select class="form-select" id="f-unit" name="unit_id"></select></div>
+        <div class="col-6 col-md-4 col-lg-1"><label class="form-label" for="f-year">Tahun</label><input type="number" class="form-control" id="f-year" name="year" min="1900" max="2100" inputmode="numeric" /></div>
+        <div class="col-6 col-md-4 col-lg-1"><label class="form-label" for="f-access">Akses</label><select class="form-select" id="f-access" name="access_level"></select></div>
+        <div class="col-6 col-md-4 col-lg-1"><label class="form-label" for="f-status">Status</label><select class="form-select" id="f-status" name="status"></select></div>
+        <div class="col-6 col-md-4 col-lg-1"><button type="reset" class="btn btn-light w-100" title="Hapus semua filter"><i class="bi bi-x-circle me-1" aria-hidden="true"></i>Reset</button></div>
+      </form></div></div>
+      <div class="card"><div class="card-header justify-content-between"><span><i class="bi bi-archive me-1" aria-hidden="true"></i>Hasil</span><span class="filter-count" id="result-count" aria-live="polite"></span></div>
+        <div class="table-responsive"><table class="table table-hover table-stack">
+        <thead><tr><th>Kode</th><th>Judul</th><th>Klasifikasi</th><th>Unit</th><th>Tahun</th><th>Akses</th><th>Status</th><th>Berkas</th></tr></thead>
+        <tbody id="rows"></tbody></table></div><div id="empty"></div><div id="pager"></div></div>
+    </div>
+    <script type="module" src="/src/client/pages/archives.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Formulir Arsip · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb small"><li class="breadcrumb-item"><a href="/app/archives.html">Arsip</a></li><li class="breadcrumb-item active" aria-current="page" id="crumb">Arsip baru</li></ol></nav>
+      <div class="page-header"><div><h1 id="form-title">Arsip Baru</h1><p class="lead-sm" id="form-lead">Isi data arsip dan unggah berkasnya. Kode arsip dibuat otomatis dari klasifikasi, unit, dan tahun.</p></div></div>
+      <div id="form-state"></div>
+      <form id="archive-form" class="card" novalidate hidden><div class="card-body"><div class="row g-3">
+        <div class="col-12"><label class="form-label" for="title">Judul arsip *</label><input class="form-control" id="title" name="title" required minlength="5" maxlength="200" /></div>
+        <div class="col-12"><label class="form-label" for="description">Deskripsi *</label><textarea class="form-control" id="description" name="description" rows="3" required minlength="10" maxlength="2000"></textarea></div>
+        <div class="col-md-6"><label class="form-label" for="classification_id">Klasifikasi *</label><select class="form-select" id="classification_id" name="classification_id" required></select></div>
+        <div class="col-md-6"><label class="form-label" for="unit_id">Unit pemilik *</label><select class="form-select" id="unit_id" name="unit_id" required aria-describedby="unit-help"></select><div class="form-text" id="unit-help"></div></div>
+        <div class="col-md-4"><label class="form-label" for="document_date">Tanggal dokumen *</label><input type="date" class="form-control" id="document_date" name="document_date" required /></div>
+        <div class="col-md-8"><label class="form-label" for="location">Lokasi fisik</label><input class="form-control" id="location" name="location" maxlength="150" placeholder="mis. Ruang Arsip 1 / Rak B / Boks 12" aria-describedby="location-help" /><div class="form-text" id="location-help">Tulis ruang, rak, dan boks tempat arsip fisik disimpan. Kosongkan bila hanya ada versi digital.</div></div>
+        <div class="col-md-6"><label class="form-label" for="access_level">Tingkat akses *</label><select class="form-select" id="access_level" name="access_level" required aria-describedby="access-help"></select><div class="form-text" id="access-help">Biasa: dapat dilihat semua unit. Terbatas: berkas hanya untuk unit pemilik. Rahasia: hanya administrator dan arsiparis.</div></div>
+        <div class="col-12" id="file-fields"><div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="file">Berkas arsip *</label><input type="file" class="form-control" id="file" name="file" accept="application/pdf,image/jpeg,image/png" aria-describedby="file-help" /><div class="form-text" id="file-help">PDF, JPG, atau PNG, maksimal 2 MB.</div></div>
+          <div class="col-md-6"><label class="form-label" for="note">Catatan versi</label><input class="form-control" id="note" name="note" maxlength="300" placeholder="mis. Hasil pindai dokumen asli" /></div>
+        </div></div>
+      </div></div>
+      <div class="card-footer bg-transparent d-flex justify-content-end gap-2"><a class="btn btn-light" href="/app/archives.html" id="cancel">Batal</a><button type="submit" class="btn btn-primary" id="save"><i class="bi bi-check2 me-1" aria-hidden="true"></i>Simpan arsip</button></div></form>
+    </div>
+    <script type="module" src="/src/client/pages/archive-form.ts"></script>
+  </body>
+</html>

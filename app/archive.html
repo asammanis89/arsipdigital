@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Detail Arsip · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb small"><li class="breadcrumb-item"><a href="/app/archives.html">Arsip</a></li><li class="breadcrumb-item active" aria-current="page" id="crumb">Detail</li></ol></nav>
+      <div id="detail"><div class="state-box"><div class="spinner-border text-primary" role="status"><span class="visually-hidden">Memuat…</span></div></div></div>
+    </div>
+    <div class="modal fade" id="action-modal" tabindex="-1" aria-labelledby="action-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="action-form" novalidate>
+        <div class="modal-header"><h2 class="modal-title fs-5" id="action-title">Aksi</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body" id="action-fields"></div>
+        <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary" id="action-submit">Kirim</button></div>
+      </form></div>
+    </div>
+    <script type="module" src="/src/client/pages/archive.ts"></script>
+  </body>
+</html>

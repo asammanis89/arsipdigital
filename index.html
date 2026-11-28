@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Masuk · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="visually-hidden-focusable btn btn-light position-absolute m-2" style="z-index:1100" href="#login-form">Lewati ke formulir masuk</a>
+    <div class="demo-banner" role="note"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Demo portofolio independen — bukan sistem resmi pemerintah. Seluruh data bersifat sintetis.</div>
+    <div class="auth-page">
+      <section class="auth-hero" aria-label="Tentang aplikasi" data-editable-bg="banner">
+        <div class="brand"><img src="/favicon.svg" alt="" width="44" height="44" /><span>ArsipDigital</span></div>
+        <div><span class="eyebrow">Kabupaten Contoh · fiktif</span></div>
+        <h1 data-editable="hero_title">Arsip kantor tertata, mudah dicari, aman dipinjam.</h1>
+        <p class="lede" data-editable="hero_text">Simulasi pengelolaan arsip dan dokumen: kode klasifikasi, versi berkas, riwayat perubahan, dan peminjaman dengan persetujuan. Semua arsip di sini adalah data sintetis untuk Kabupaten Contoh (fiktif).</p>
+        <p class="credit">Foto: MChe Lee / Unsplash · Proyek portofolio independen, tidak berafiliasi dengan instansi pemerintah mana pun.</p>
+      </section>
+      <main class="auth-form" id="main">
+        <button type="button" class="theme-toggle auth-theme" data-theme-toggle aria-label="Tema gelap" aria-pressed="false"><i class="bi bi-moon-stars-fill icon-to-dark" aria-hidden="true"></i><i class="bi bi-sun-fill icon-to-light" aria-hidden="true"></i></button>
+        <div class="auth-card">
+          <h2 class="mb-1">Masuk</h2>
+          <p class="text-muted mb-4">Silakan masuk dengan akun Anda, atau pilih salah satu akun demo di bawah.</p>
+          <div id="login-alert" class="alert d-none" role="alert"></div>
+          <form id="login-form" novalidate>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control form-control-lg" id="email" name="email" autocomplete="username" required maxlength="150" />
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Kata sandi</label>
+              <div class="input-group">
+                <input type="password" class="form-control form-control-lg" id="password" name="password" autocomplete="current-password" required maxlength="200" />
+                <button class="btn btn-light" type="button" id="toggle-password" aria-label="Tampilkan kata sandi"><i class="bi bi-eye" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg w-100" id="login-submit">Masuk</button>
+          </form>
+          <div class="mt-4">
+            <div class="label-caps mb-2">Akun demo · kata sandi <code>Demo12345</code></div>
+            <div class="d-grid gap-2">
+              <button type="button" class="btn btn-light demo-account" data-email="admin@arsip-demo.test"><span class="avatar" aria-hidden="true">AD</span>
+                <span><span class="fw-semibold d-block">Administrator</span><span class="small text-muted">admin@arsip-demo.test — Semua fitur: master data, akun, log, tampilan</span></span></button>
+              <button type="button" class="btn btn-light demo-account" data-email="arsiparis@arsip-demo.test"><span class="avatar" aria-hidden="true">AR</span>
+                <span><span class="fw-semibold d-block">Arsiparis</span><span class="small text-muted">arsiparis@arsip-demo.test — Kelola arsip, status, dan persetujuan pinjam</span></span></button>
+              <button type="button" class="btn btn-light demo-account" data-email="staf@arsip-demo.test"><span class="avatar" aria-hidden="true">ST</span>
+                <span><span class="fw-semibold d-block">Staf · BKD</span><span class="small text-muted">staf@arsip-demo.test — Arsip unit sendiri dan pengajuan pinjam</span></span></button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/client/pages/login.ts"></script>
+  </body>
+</html>

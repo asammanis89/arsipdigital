@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Klasifikasi Arsip · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <div class="page-header"><div><h1>Klasifikasi Arsip</h1><p class="lead-sm">Kode klasifikasi, masa simpan (retensi), dan tingkat akses bawaan. Klasifikasi yang masih dipakai arsip tidak dapat dihapus.</p></div>
+        <button class="btn btn-primary" id="add"><i class="bi bi-plus-lg me-1" aria-hidden="true"></i>Tambah Klasifikasi</button></div>
+      <div class="card"><div class="table-responsive"><table class="table table-hover table-stack">
+        <thead><tr><th>Kode</th><th>Nama</th><th>Retensi</th><th>Akses bawaan</th><th>Arsip</th><th class="text-end">Aksi</th></tr></thead><tbody id="rows"></tbody></table></div><div id="empty"></div></div>
+    </div>
+    <div class="modal fade" id="crud-modal" tabindex="-1" aria-labelledby="crud-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="crud-form" novalidate>
+        <div class="modal-header"><h2 class="modal-title fs-5" id="crud-title">Data</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body" id="crud-fields"></div>
+        <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary" id="crud-submit">Simpan</button></div>
+      </form></div>
+    </div>
+    <script type="module" src="/src/client/pages/classifications.ts"></script>
+  </body>
+</html>

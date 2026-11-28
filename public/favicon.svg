@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ArsipDigital">
+<title>ArsipDigital</title>
+<rect width="512" height="512" rx="112" fill="#1F4D3A"/>
+<path d="M120 190h272v186c0 13-11 24-24 24H144c-13 0-24-11-24-24z" fill="#D8C39A"/>
+<rect x="100" y="130" width="312" height="72" rx="16" fill="#D8C39A" stroke="#1F4D3A" stroke-width="12"/>
+<rect x="206" y="236" width="100" height="34" rx="17" fill="#1F4D3A"/>
+<path d="M176 320h160M176 352h104" stroke="#1F4D3A" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+</svg>

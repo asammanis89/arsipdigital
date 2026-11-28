@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Peminjaman · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <div class="page-header"><div><h1>Peminjaman</h1><p class="lead-sm" id="loans-sub">Pengajuan dan riwayat peminjaman arsip. Ajukan peminjaman dari halaman detail arsip.</p></div>
+        <a class="btn btn-light" href="/app/archives.html"><i class="bi bi-search me-1" aria-hidden="true"></i>Cari arsip untuk dipinjam</a></div>
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+        <nav aria-label="Cakupan peminjaman"><ul class="nav nav-pills gap-2" id="scope-tabs"></ul></nav>
+        <form id="filters" class="d-flex align-items-center gap-2" role="search" aria-label="Saring peminjaman"><label class="small text-muted text-nowrap" for="f-status">Status</label><select class="form-select form-select-sm" id="f-status" name="status"></select></form>
+      </div>
+      <div class="card"><div class="table-responsive"><table class="table table-hover table-stack">
+        <thead><tr><th>Arsip</th><th>Peminjam</th><th>Keperluan</th><th>Status</th><th>Diajukan</th><th>Jatuh tempo</th><th class="text-end">Aksi</th></tr></thead>
+        <tbody id="rows"></tbody></table></div><div id="empty"></div><div id="pager"></div></div>
+    </div>
+    <div class="modal fade" id="action-modal" tabindex="-1" aria-labelledby="action-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="action-form" novalidate>
+        <div class="modal-header"><h2 class="modal-title fs-5" id="action-title">Aksi</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body" id="action-fields"></div>
+        <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary" id="action-submit">Kirim</button></div>
+      </form></div>
+    </div>
+    <script type="module" src="/src/client/pages/loans.ts"></script>
+  </body>
+</html>

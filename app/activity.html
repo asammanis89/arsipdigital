@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ArsipDigital — demo sistem pengelolaan arsip dan dokumen (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Log Aktivitas · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="page" hidden>
+      <div class="page-header"><div><h1>Log Aktivitas</h1><p class="lead-sm">Jejak audit: siapa melakukan apa dan kapan. Log tidak dapat diubah melalui aplikasi.</p></div></div>
+      <div class="card mb-3"><div class="card-body">
+        <form id="filters" class="row g-2 align-items-end filter-bar" role="search" aria-label="Saring log">
+          <div class="col-md-4"><label class="form-label" for="f-q">Cari deskripsi / pengguna</label><input type="search" class="form-control" id="f-q" name="q" maxlength="100" /></div>
+          <div class="col-md-3"><label class="form-label" for="f-action">Aksi</label><select class="form-select" id="f-action" name="action"></select></div>
+          <div class="col-6 col-md-2"><label class="form-label" for="f-from">Dari</label><input type="date" class="form-control" id="f-from" name="from" /></div>
+          <div class="col-6 col-md-2"><label class="form-label" for="f-to">Sampai</label><input type="date" class="form-control" id="f-to" name="to" /></div>
+          <div class="col-md-1"><button type="reset" class="btn btn-light w-100">Reset</button></div>
+        </form>
+      </div></div>
+      <div class="card">
+        <div class="table-responsive">
+          <table class="table table-stack">
+            <thead><tr><th>Waktu</th><th>Pengguna</th><th>Aksi</th><th>Deskripsi</th><th>IP</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div id="empty"></div>
+        <div id="pager"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/client/pages/activity.ts"></script>
+  </body>
+</html>
