@@ -37,36 +37,37 @@ siapa yang sedang meminjamnya. ArsipDigital mengumpulkan semuanya di satu tempat
 
 ## Alur kerjanya
 
-```mermaid
-flowchart LR
-  A[Staf atau arsiparis<br/>mendaftarkan arsip + berkas] --> B[Kode arsip dibuat otomatis]
-  B --> C[Berkas bisa diperbarui<br/>versi 1, 2, 3 ...]
-  B --> D[Staf unit lain<br/>mengajukan pinjam]
-  D --> E{Arsiparis}
-  E -- setujui --> F[Berkas bisa diunduh<br/>selama dipinjam]
-  E -- tolak --> G[Pengajuan ditutup<br/>dengan alasan]
-  F --> H[Dikembalikan<br/>akses ditutup lagi]
-  H --> I[Laporan rekap<br/>Excel / PDF]
-```
+<img src="docs/screenshots/00-alur.webp" alt="Alur: daftarkan arsip, kode otomatis, ajukan pinjam, disetujui arsiparis, unduh lalu kembalikan" width="100%">
 
-## Lihat tampilannya
+## Fitur andalan
+
+### Semua tentang satu arsip di satu halaman
+Kode, lokasi rak, tingkat akses, berkas terbaru, riwayat versi, dan status peminjaman.
+
+<img src="docs/screenshots/04-detail-arsip.webp" alt="Detail arsip" width="100%">
+
+### Peminjaman yang tercatat
+Arsiparis menyetujui atau menolak pengajuan, mencatat pengembalian, dan melihat yang terlambat.
+
+<img src="docs/screenshots/05-peminjaman.webp" alt="Daftar peminjaman" width="100%">
+
+### Cari arsip dalam hitungan detik
+Kata kunci, klasifikasi, unit, tahun, tingkat akses, dan status bisa dikombinasikan.
+
+<img src="docs/screenshots/03-daftar-arsip.webp" alt="Daftar arsip dengan filter" width="100%">
+
+## Tampilan lain
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/01-masuk.webp" alt="Halaman masuk dengan foto rak arsip dan pilihan akun demo"><br><sub><b>Halaman masuk</b> — pilih akun demo, langsung masuk.</sub></td>
-    <td width="50%"><img src="docs/screenshots/03-daftar-arsip.webp" alt="Daftar arsip dengan filter klasifikasi, unit, tahun, akses, dan status"><br><sub><b>Daftar arsip</b> — cari dengan kode, judul, atau lokasi rak.</sub></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/01-masuk.webp" alt="Halaman masuk"><br><sub><b>Halaman masuk</b> — Pilih akun demo, langsung masuk.</sub></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/06-laporan.webp" alt="Laporan"><br><sub><b>Laporan</b> — Rekap per klasifikasi, unit, atau tahun.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/04-detail-arsip.webp" alt="Detail arsip berisi metadata, berkas saat ini, riwayat versi, dan status peminjaman"><br><sub><b>Detail arsip</b> — metadata, berkas, versi, dan riwayat.</sub></td>
-    <td><img src="docs/screenshots/05-peminjaman.webp" alt="Daftar peminjaman dengan tombol setujui, tolak, dan kembalikan"><br><sub><b>Peminjaman</b> — setujui, tolak, atau catat pengembalian.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/06-laporan.webp" alt="Halaman laporan rekap per klasifikasi dengan ekspor Excel dan PDF"><br><sub><b>Laporan</b> — rekap per klasifikasi, unit, atau tahun.</sub></td>
-    <td><img src="docs/screenshots/07-dasbor-gelap.webp" alt="Dasbor dalam tema gelap"><br><sub><b>Tema gelap</b> — satu klik di tombol bulan/matahari.</sub></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/07-dasbor-gelap.webp" alt="Tema gelap"><br><sub><b>Tema gelap</b> — Satu klik di tombol bulan/matahari.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="docs/screenshots/08-hp.webp" alt="Tampilan di HP" width="240"><br><sub><b>Di HP</b> — Nyaman di HP: menu pindah ke laci samping, tombol yang tidak muat masuk ke menu "Lainnya".</sub></td>
   </tr>
 </table>
-
-<p align="center"><img src="docs/screenshots/08-hp.webp" alt="Tampilan daftar arsip di layar HP" width="300"><br><sub>Nyaman dipakai di HP: menu pindah ke laci samping, tombol yang tidak muat masuk ke menu "Lainnya".</sub></p>
 
 ## Fitur utama
 
