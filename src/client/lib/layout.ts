@@ -5,6 +5,7 @@ import { ROLE_LABELS } from '../../shared/constants';
 import { api } from './api';
 import { $, confirmDialog, html, initials, raw, setHtml, showError, toast } from './dom';
 import { startMotion } from './motion';
+import { startOverflowMenus } from './overflow';
 import { initTheme, themeToggleButton } from './theme';
 
 export interface CurrentUser {
@@ -123,6 +124,7 @@ export async function mountApp(activeKey: string, allowed: Role[] = ALL_ROLES): 
   document.body.append(...keep);
   initTheme();
   startMotion();
+  startOverflowMenus();
 
   const drawerEl = $('#nav-drawer')!;
   const drawer = new Offcanvas(drawerEl);

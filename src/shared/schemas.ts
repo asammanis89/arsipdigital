@@ -86,7 +86,11 @@ export const loanCreateSchema = z.object({
     .min(1, 'Minimal 1 hari.')
     .max(MAX_LOAN_DAYS, `Maksimal ${MAX_LOAN_DAYS} hari.`),
 });
-export const loanApproveSchema = z.object({ note: optionalText(500) });
+/** The approver may shorten or extend the requested period (1–MAX_LOAN_DAYS); omitted = the borrower's request. */
+export const loanApproveSchema = z.object({
+  note: optionalText(500),
+  days: z.coerce.number().int().min(1, 'Minimal 1 hari.').max(MAX_LOAN_DAYS, `Maksimal ${MAX_LOAN_DAYS} hari.`).optional(),
+});
 export const loanRejectSchema = z.object({ note: trimmed(5, 500) });
 
 /** `terlambat` is a computed filter (dipinjam and past due), not a stored status. */

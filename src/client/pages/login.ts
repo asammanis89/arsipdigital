@@ -2,6 +2,7 @@ import '../styles/app.css';
 import { api, ApiError } from '../lib/api';
 import { $, $$, withLoading } from '../lib/dom';
 import { startMotion } from '../lib/motion';
+import { startOverflowMenus } from '../lib/overflow';
 import { applyOverrides } from '../lib/site-overrides';
 import { initTheme } from '../lib/theme';
 
@@ -9,6 +10,7 @@ initTheme();
 // Saved texts are applied before the word-by-word headline motion starts; the photo follows from IndexedDB.
 await applyOverrides();
 startMotion();
+startOverflowMenus();
 
 const form = $<HTMLFormElement>('#login-form')!;
 const alertBox = $('#login-alert')!;

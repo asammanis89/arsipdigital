@@ -203,13 +203,12 @@ function openStatus() {
       Object.entries(ARCHIVE_STATUS_LABELS).map(([value, label]) => ({ value, label })),
       archive.status,
     )}</select></div>
-      <div><label class="form-label" for="s-note">Catatan *</label><textarea class="form-control" id="s-note" name="note" rows="3" required minlength="5" maxlength="500" placeholder="mis. Masa aktif sudah lewat, dipindah ke arsip inaktif"></textarea><div class="form-text">Catatan tersimpan di riwayat arsip.</div></div>`,
+      <div><label class="form-label" for="s-note">Catatan (opsional)</label><textarea class="form-control" id="s-note" name="note" rows="3" maxlength="500" placeholder="mis. Masa aktif sudah lewat, dipindah ke arsip inaktif"></textarea><div class="form-text">Catatan tersimpan di riwayat arsip.</div></div>`,
     'Simpan status',
     async (form) => {
       const status = (form.elements.namedItem('status') as HTMLSelectElement).value as ArchiveStatus;
       const note = (form.elements.namedItem('note') as HTMLTextAreaElement).value.trim();
-      if (note.length < 5) throw invalid('note', 'Catatan minimal 5 karakter.');
-      const res = await api(`/archives/${id}/status`, { method: 'POST', body: { status, note } });
+      const res = await api(`/archives/${id}/status`, { method: 'POST', body: { status, note: note || null } });
       toast(res?.message ?? `Status diubah menjadi ${ARCHIVE_STATUS_LABELS[status]}.`);
       await load();
     },

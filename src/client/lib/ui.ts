@@ -31,7 +31,7 @@ export interface ArchiveEvent { id: number; type: string; description: string; u
 export interface Loan {
   id: number; archive_id: number; archive_code: string; archive_title: string; borrower_id: number; borrower_name: string; unit_name: string;
   purpose: string; status: LoanStatus; requested_at: string; decided_at: string | null; decided_by_name: string | null;
-  decision_note: string | null; due_date: string | null; returned_at: string | null; overdue: boolean;
+  decision_note: string | null; due_date: string | null; returned_at: string | null; overdue: boolean; days: number;
 }
 export interface Classification { id: number; code: string; name: string; description: string | null; retention_active_years: number; retention_inactive_years: number; default_access: AccessLevel; archive_count: number }
 export interface Unit { id: number; code: string; name: string; archive_count: number; user_count: number }

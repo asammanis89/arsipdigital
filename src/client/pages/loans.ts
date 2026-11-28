@@ -137,8 +137,8 @@ const summary = (l: Loan) => html`<div class="mb-3 small">${codeLabel(l.archive_
 function approve(l: Loan) {
   openModal(
     'Setujui peminjaman',
-    html`${summary(l)}<label class="form-label" for="a-days">Lama pinjam (hari) *</label><input type="number" class="form-control" id="a-days" name="days" required min="1" max="${MAX_LOAN_DAYS}" value="7" aria-describedby="a-days-help" />
-      <div class="form-text" id="a-days-help">1–${MAX_LOAN_DAYS} hari. Jatuh tempo dihitung dari hari ini.</div>`,
+    html`${summary(l)}<label class="form-label" for="a-days">Lama pinjam (hari) *</label><input type="number" class="form-control" id="a-days" name="days" required min="1" max="${MAX_LOAN_DAYS}" value="${l.days ?? 7}" aria-describedby="a-days-help" />
+      <div class="form-text" id="a-days-help">Diisi sesuai permintaan peminjam; boleh diubah (1–${MAX_LOAN_DAYS} hari). Jatuh tempo dihitung dari hari ini.</div>`,
     'Setujui',
     async () => {
       const days = Number((actionForm.elements.namedItem('days') as HTMLInputElement).value);

@@ -448,3 +448,22 @@ a.stat-card:hover { transform: translateY(-3px); }
   .w { display: inline; }
   .skeleton { animation: none; }
 }
+
+/* ---- Overflow menus: buttons/nav items that do not fit move into "Lainnya" (lib/overflow.ts) ---- */
+.overflow-menu { flex-shrink: 0; }
+.overflow-menu .overflow-toggle { display: inline-flex; align-items: center; gap: 0.4rem; white-space: nowrap; }
+.overflow-menu-nav .overflow-toggle { background: transparent; border: 0; color: inherit; font: inherit; font-weight: 600; padding: 0.5rem 0.85rem; border-radius: 10px; cursor: pointer; }
+.overflow-menu-nav .overflow-toggle:hover, .overflow-menu-nav .overflow-toggle[aria-expanded='true'] { background: rgba(127, 127, 127, 0.16); }
+.overflow-menu .dropdown-menu { min-width: 12rem; padding: 0.35rem; border-radius: 12px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18); }
+.overflow-menu .dropdown-item { display: flex; align-items: center; gap: 0.55rem; border-radius: 8px; padding: 0.5rem 0.75rem; font-weight: 500; white-space: nowrap; }
+.overflow-menu .dropdown-item i { width: 1.1rem; text-align: center; }
+.overflow-menu .dropdown-item.active, .overflow-menu .dropdown-item:active { background: var(--bs-primary); color: #fff; }
+@media (max-width: 575.98px) { .overflow-menu .overflow-label { display: none; } }
+/* Let header button rows wrap so a too-long row is detected (items on a second line) and folded. */
+.page-header > div:has(> .btn), .card-header:has(> .btn) { flex-wrap: wrap; }
+/* Screen-reader chart tables: tables ignore width:1px, which widened phone layouts. */
+table.visually-hidden { display: block !important; }
+/* The ripple rule sets .theme-toggle to position: relative; keep the sign-in toggle pinned to its corner. */
+.theme-toggle.auth-theme { position: absolute; }
+/* Two-colour rule: inline code uses the text colour, not Bootstrap pink. */
+code { color: inherit; background: rgba(127, 127, 127, 0.12); padding: 0.05em 0.35em; border-radius: 4px; }

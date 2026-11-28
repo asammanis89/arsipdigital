@@ -140,11 +140,12 @@ loanRoutes.post('/:id/approve', requireRole('admin', 'arsiparis'), async (c) => 
   const input = validate(loanApproveSchema, await readJson(c).catch(() => ({})));
   if (loan.status !== 'diajukan') throw transitionError(loan.status);
   const now = nowSql();
-  const dueDate = todaySql(loan.days);
+  const days = input.days ?? Number(loan.days);
+  const dueDate = todaySql(days);
   await atomic(db, [
     db
-      .prepare("UPDATE loans SET status = 'dipinjam', decided_at = ?, decided_by = ?, decision_note = ?, due_date = ? WHERE id = ? AND status = 'diajukan'")
-      .bind(now, user.id, input.note, dueDate, id),
+      .prepare("UPDATE loans SET status = 'dipinjam', decided_at = ?, decided_by = ?, decision_note = ?, due_date = ?, days = ? WHERE id = ? AND status = 'diajukan'")
+      .bind(now, user.id, input.note, dueDate, days, id),
     archiveEvent(db, loan.archive_id, user.id, 'dipinjam', `Dipinjam oleh ${loan.borrower_name} sampai ${dueDate}`, now),
   ]);
   await logActivity(c, {

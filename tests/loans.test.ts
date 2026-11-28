@@ -58,7 +58,14 @@ describe('loan state machine', () => {
     expect(after.events.some((e: any) => e.type === 'dikembalikan')).toBe(true);
 
     // The archive can be borrowed again once returned.
-    expect((await t.request('/loans', { method: 'POST', cookie: staff, json: { archive_id: archive.id, purpose, days: 2 } })).status).toBe(201);
+    const again = await json(await t.request('/loans', { method: 'POST', cookie: staff, json: { archive_id: archive.id, purpose, days: 2 } }));
+    expect(again.status).toBe(201);
+
+    // The approver may change the period; out-of-range values are refused.
+    const againId = again.body.data.id;
+    expect((await t.request(`/loans/${againId}/approve`, { method: 'POST', cookie: arsiparis, json: { days: 15 } })).status).toBe(422);
+    const adjusted = await json(await t.request(`/loans/${againId}/approve`, { method: 'POST', cookie: arsiparis, json: { days: 7 } }));
+    expect(adjusted.body.data).toMatchObject({ status: 'dipinjam', due_date: todaySql(7), days: 7 });
   });
 
   it('allows one open loan per archive (409)', async () => {
