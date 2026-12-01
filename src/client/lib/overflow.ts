@@ -27,9 +27,15 @@ function overflowing(row: Row) {
   const { el } = row;
   const items = itemsOf(row);
   if (!items.length) return false;
+  // Vertical stacks (column flex) are meant to be on several lines.
+  if (getComputedStyle(el).flexDirection.startsWith('column')) return false;
   if (el.scrollWidth > el.clientWidth + 1) return true;
+  // An item that shrank until its label is cut (overflow:hidden lets flex items shrink below their text) counts too.
+  if (items.some((i) => i.scrollWidth > i.clientWidth + 1)) return true;
+  // Wrapped = pushed down by about a line. Items of different heights centred on one line differ by less than half the first one's height.
   const top = items[0]!.offsetTop;
-  return items.some((i) => Math.abs(i.offsetTop - top) > 4) || (!!row.menu && Math.abs(row.menu.offsetTop - top) > 4);
+  const limit = Math.max(4, items[0]!.offsetHeight / 2);
+  return items.some((i) => Math.abs(i.offsetTop - top) > limit) || (!!row.menu && Math.abs(row.menu.offsetTop - top) > limit);
 }
 
 function restore(row: Row) {

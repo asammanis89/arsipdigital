@@ -467,3 +467,9 @@ table.visually-hidden { display: block !important; }
 .theme-toggle.auth-theme { position: absolute; }
 /* Two-colour rule: inline code uses the text colour, not Bootstrap pink. */
 code { color: inherit; background: rgba(127, 127, 127, 0.12); padding: 0.05em 0.35em; border-radius: 4px; }
+
+/* Layout audit 2026-12-01: no clipped labels, no sideways page scroll. */
+/* Menu links never shrink: a link that does not fit moves into "Lainnya" instead of being cut. */
+:where(.pillbar, .site-nav, [data-overflow]) > a { flex-shrink: 0; }
+/* Keeps absolutely positioned helpers (visually-hidden header labels) inside the table's scroll area. */
+.table-responsive { position: relative; }
