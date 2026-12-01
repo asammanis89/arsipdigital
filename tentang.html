@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <script src="/theme-init.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tentang ArsipDigital: untuk apa aplikasi ini, alurnya, siapa pemakainya, dan cara mencoba demonya (proyek portofolio independen, data sintetis)." />
+    <meta name="robots" content="noindex" />
+    <title>Tentang · ArsipDigital</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body class="about-page">
+    <a class="visually-hidden-focusable btn btn-light position-absolute m-2" style="z-index:1100" href="#main">Lewati ke konten</a>
+    <div class="demo-banner" role="note"><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Demo portofolio independen — bukan sistem resmi pemerintah. Seluruh data bersifat sintetis.</div>
+
+    <header class="about-top">
+      <div class="about-wrap about-top-inner">
+        <a class="about-brand" href="/" aria-label="ArsipDigital — halaman masuk"><img src="/favicon.svg" alt="" width="36" height="36" /><span>ArsipDigital</span></a>
+        <div class="about-top-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Tema gelap" aria-pressed="false"><i class="bi bi-moon-stars-fill icon-to-dark" aria-hidden="true"></i><i class="bi bi-sun-fill icon-to-light" aria-hidden="true"></i></button>
+          <a class="btn btn-primary" href="/"><i class="bi bi-box-arrow-in-right me-1" aria-hidden="true"></i>Masuk</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- 1. Hero -->
+      <section class="about-hero" aria-labelledby="hero-title">
+        <div class="about-wrap about-hero-grid">
+          <div class="about-hero-text">
+            <span class="about-kicker" data-hero>Tentang aplikasi</span>
+            <h1 id="hero-title" data-hero>Arsip kantor tertata, mudah dicari, aman dipinjam.</h1>
+            <p class="about-lede" data-hero>ArsipDigital mencatat setiap arsip kantor: kodenya, lokasi raknya, berkasnya, dan siapa yang sedang meminjam.</p>
+            <div class="about-cta" data-hero>
+              <a class="btn btn-primary btn-lg" href="/"><i class="bi bi-play-fill me-1" aria-hidden="true"></i>Coba demo</a>
+              <a class="btn btn-light btn-lg" href="#alur"><i class="bi bi-arrow-down me-1" aria-hidden="true"></i>Lihat alurnya</a>
+            </div>
+            <ul class="about-facts" data-hero>
+              <li><i class="bi bi-people" aria-hidden="true"></i>3 peran</li>
+              <li><i class="bi bi-shield-lock" aria-hidden="true"></i>3 tingkat akses</li>
+              <li><i class="bi bi-clock-history" aria-hidden="true"></i>Riwayat lengkap</li>
+            </ul>
+          </div>
+          <div class="about-hero-visual">
+            <figure class="device" data-device>
+              <div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><b>arsipdigital / dasbor</b></div>
+              <img class="shot-light" src="/about/dasbor.webp" width="1440" height="900" alt="Dasbor ArsipDigital: jumlah arsip per status, pinjaman terlambat, dan grafik arsip per klasifikasi dan per tahun" fetchpriority="high" />
+              <img class="shot-dark" src="/about/dasbor-gelap.webp" width="1440" height="900" alt="Dasbor ArsipDigital dalam tema gelap" loading="lazy" />
+            </figure>
+            <span class="code-label lg hero-chip" data-chip aria-hidden="true"><i class="bi bi-tag-fill me-1"></i>HK.01/BKD/2026/0001</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Masalah -> Solusi -->
+      <section class="about-section" aria-labelledby="problem-title">
+        <div class="about-wrap">
+          <div class="about-head">
+            <span class="about-kicker">Masalahnya</span>
+            <h2 id="problem-title">Dari lemari penuh map ke satu daftar</h2>
+            <p>Tiga kendala yang sering muncul di ruang arsip.</p>
+          </div>
+          <ul class="ps-list">
+            <li class="ps-row" data-pair>
+              <div class="ps-card ps-before"><i class="bi bi-inboxes" aria-hidden="true"></i><div><small>Sebelum</small><span>Arsip tersebar di lemari, map, dan folder</span></div></div>
+              <i class="bi bi-arrow-right ps-arrow" aria-hidden="true"></i>
+              <div class="ps-card ps-after"><i class="bi bi-archive" aria-hidden="true"></i><div><small>Dengan ArsipDigital</small><span>Semua arsip tercatat dengan kode unik</span></div></div>
+            </li>
+            <li class="ps-row" data-pair>
+              <div class="ps-card ps-before"><i class="bi bi-hourglass-split" aria-hidden="true"></i><div><small>Sebelum</small><span>Mencari satu surat bisa makan waktu lama</span></div></div>
+              <i class="bi bi-arrow-right ps-arrow" aria-hidden="true"></i>
+              <div class="ps-card ps-after"><i class="bi bi-search" aria-hidden="true"></i><div><small>Dengan ArsipDigital</small><span>Ketemu dalam hitungan detik lewat filter</span></div></div>
+            </li>
+            <li class="ps-row" data-pair>
+              <div class="ps-card ps-before"><i class="bi bi-question-circle" aria-hidden="true"></i><div><small>Sebelum</small><span>Tidak jelas siapa yang sedang meminjam</span></div></div>
+              <i class="bi bi-arrow-right ps-arrow" aria-hidden="true"></i>
+              <div class="ps-card ps-after"><i class="bi bi-journal-check" aria-hidden="true"></i><div><small>Dengan ArsipDigital</small><span>Pinjaman tercatat, yang terlambat langsung ditandai</span></div></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3. Alurnya -->
+      <section class="about-section about-band" id="alur" aria-labelledby="flow-title">
+        <div class="about-wrap">
+          <div class="about-head">
+            <span class="about-kicker">Alurnya</span>
+            <h2 id="flow-title">Dari rak, kembali ke rak</h2>
+            <p>Lima langkah yang dilalui setiap arsip.</p>
+          </div>
+          <div class="flow" data-flow>
+            <div class="flow-track" aria-hidden="true"><div class="flow-fill" data-flow-fill></div></div>
+            <ol class="flow-steps">
+              <li class="flow-step" data-step>
+                <span class="flow-icon"><i class="bi bi-folder-plus" aria-hidden="true"></i><b>1</b></span>
+                <div><h3>Daftarkan arsip</h3><p>Judul, klasifikasi, rak, dan berkasnya.</p></div>
+              </li>
+              <li class="flow-step" data-step>
+                <span class="flow-icon"><i class="bi bi-upc-scan" aria-hidden="true"></i><b>2</b></span>
+                <div><h3>Kode terbit otomatis</h3><p><span class="code-label">HK.01/BKD/2026/0001</span></p></div>
+              </li>
+              <li class="flow-step" data-step>
+                <span class="flow-icon"><i class="bi bi-journal-arrow-up" aria-hidden="true"></i><b>3</b></span>
+                <div><h3>Ajukan pinjam</h3><p>Staf unit lain meminta akses.</p></div>
+              </li>
+              <li class="flow-step" data-step>
+                <span class="flow-icon"><i class="bi bi-check2-circle" aria-hidden="true"></i><b>4</b></span>
+                <div><h3>Arsiparis memutuskan</h3><p>Setujui, atau tolak dengan alasan.</p></div>
+              </li>
+              <li class="flow-step" data-step>
+                <span class="flow-icon"><i class="bi bi-arrow-repeat" aria-hidden="true"></i><b>5</b></span>
+                <div><h3>Unduh, lalu kembalikan</h3><p>Lewat jatuh tempo? Ditandai terlambat.</p></div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Siapa yang memakai -->
+      <section class="about-section" aria-labelledby="roles-title">
+        <div class="about-wrap">
+          <div class="about-head">
+            <span class="about-kicker">Pemakainya</span>
+            <h2 id="roles-title">Tiga peran, tugasnya jelas</h2>
+            <p>Setiap orang hanya melihat arsip yang boleh ia lihat.</p>
+          </div>
+          <div class="role-grid">
+            <article class="role-card" data-reveal>
+              <span class="avatar" aria-hidden="true">AD</span>
+              <h3><i class="bi bi-person-gear" aria-hidden="true"></i>Administrator</h3>
+              <p>Mengatur unit, klasifikasi, akun, dan tampilan situs.</p>
+            </article>
+            <article class="role-card" data-reveal>
+              <span class="avatar" aria-hidden="true">AR</span>
+              <h3><i class="bi bi-person-badge" aria-hidden="true"></i>Arsiparis</h3>
+              <p>Mengelola semua arsip dan memutuskan pengajuan pinjam.</p>
+            </article>
+            <article class="role-card" data-reveal>
+              <span class="avatar" aria-hidden="true">ST</span>
+              <h3><i class="bi bi-person" aria-hidden="true"></i>Staf</h3>
+              <p>Mencatat arsip unitnya dan meminjam arsip unit lain.</p>
+            </article>
+          </div>
+          <div class="access-strip" data-reveal>
+            <h3 class="label-caps">Tingkat akses arsip</h3>
+            <ul>
+              <li><span class="pill"><i class="bi bi-unlock" aria-hidden="true"></i>Biasa</span><span>Terlihat semua unit</span></li>
+              <li><span class="pill pill-green"><i class="bi bi-lock" aria-hidden="true"></i>Terbatas</span><span>Unit pemilik, arsiparis, admin</span></li>
+              <li><span class="pill pill-strong"><i class="bi bi-shield-lock" aria-hidden="true"></i>Rahasia</span><span>Hanya arsiparis dan admin</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Fitur utama -->
+      <section class="about-section about-band" id="fitur" aria-labelledby="features-title">
+        <div class="about-wrap">
+          <div class="about-head">
+            <span class="about-kicker">Fiturnya</span>
+            <h2 id="features-title">Yang bisa dilakukan</h2>
+            <p>Fitur yang dipakai petugas arsip sehari-hari.</p>
+          </div>
+          <ul class="feature-grid">
+            <li class="feature-tile" data-reveal><i class="bi bi-upc-scan" aria-hidden="true"></i><b>Kode otomatis</b><span>Dibuat sekali, tidak berubah</span></li>
+            <li class="feature-tile" data-reveal><i class="bi bi-files" aria-hidden="true"></i><b>Versi berkas</b><span>Revisi lama tetap tersimpan</span></li>
+            <li class="feature-tile" data-reveal><i class="bi bi-funnel" aria-hidden="true"></i><b>Cari &amp; filter</b><span>Kode, judul, unit, tahun</span></li>
+            <li class="feature-tile" data-reveal><i class="bi bi-shield-lock" aria-hidden="true"></i><b>Hak akses</b><span>Per unit dan per tingkat</span></li>
+            <li class="feature-tile" data-reveal><i class="bi bi-journal-arrow-up" aria-hidden="true"></i><b>Peminjaman</b><span>Ajukan, setujui, kembalikan</span></li>
+            <li class="feature-tile" data-reveal><i class="bi bi-file-earmark-spreadsheet" aria-hidden="true"></i><b>Laporan</b><span>Ekspor ke Excel dan PDF</span></li>
+          </ul>
+
+          <div class="code-anatomy" data-anatomy>
+            <h3 class="label-caps">Cara membaca kode arsip</h3>
+            <div class="code-parts" role="img" aria-label="Kode HK.01/BKD/2026/0001: klasifikasi HK.01, unit BKD, tahun 2026, nomor urut 0001">
+              <span class="code-part" data-part><b>HK.01</b><small>klasifikasi</small></span><span class="code-slash" aria-hidden="true">/</span>
+              <span class="code-part" data-part><b>BKD</b><small>unit</small></span><span class="code-slash" aria-hidden="true">/</span>
+              <span class="code-part" data-part><b>2026</b><small>tahun</small></span><span class="code-slash" aria-hidden="true">/</span>
+              <span class="code-part" data-part><b>0001</b><small>nomor urut</small></span>
+            </div>
+          </div>
+
+          <div class="gallery" data-gallery>
+            <div class="gallery-tabs" role="tablist" aria-label="Contoh layar">
+              <button type="button" role="tab" id="tab-detail" aria-controls="panel-detail" aria-selected="true"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Detail arsip</button>
+              <button type="button" role="tab" id="tab-pinjam" aria-controls="panel-pinjam" aria-selected="false" tabindex="-1"><i class="bi bi-journal-arrow-up" aria-hidden="true"></i>Peminjaman</button>
+              <button type="button" role="tab" id="tab-cari" aria-controls="panel-cari" aria-selected="false" tabindex="-1"><i class="bi bi-search" aria-hidden="true"></i>Pencarian</button>
+              <button type="button" role="tab" id="tab-laporan" aria-controls="panel-laporan" aria-selected="false" tabindex="-1"><i class="bi bi-bar-chart-line" aria-hidden="true"></i>Laporan</button>
+            </div>
+            <figure class="gallery-panel" role="tabpanel" id="panel-detail" aria-labelledby="tab-detail">
+              <div class="device"><div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><b>arsipdigital / arsip</b></div>
+                <img src="/about/detail.webp" width="1440" height="900" loading="lazy" alt="Halaman detail arsip: kode, lokasi rak, tingkat akses, berkas terbaru, riwayat versi, dan status peminjaman" /></div>
+              <figcaption>Kode, rak, akses, berkas, dan riwayat versi di satu halaman.</figcaption>
+            </figure>
+            <figure class="gallery-panel" role="tabpanel" id="panel-pinjam" aria-labelledby="tab-pinjam" hidden>
+              <div class="device"><div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><b>arsipdigital / peminjaman</b></div>
+                <img src="/about/peminjaman.webp" width="1440" height="900" loading="lazy" alt="Daftar peminjaman dengan status menunggu, dipinjam, dikembalikan, dan tanda terlambat" /></div>
+              <figcaption>Setujui, catat pengembalian, lihat yang terlambat.</figcaption>
+            </figure>
+            <figure class="gallery-panel" role="tabpanel" id="panel-cari" aria-labelledby="tab-cari" hidden>
+              <div class="device"><div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><b>arsipdigital / arsip</b></div>
+                <img src="/about/cari.webp" width="1440" height="900" loading="lazy" alt="Daftar arsip dengan filter kata kunci, klasifikasi, unit, tahun, tingkat akses, dan status" /></div>
+              <figcaption>Saring per klasifikasi, unit, tahun, akses, atau status.</figcaption>
+            </figure>
+            <figure class="gallery-panel" role="tabpanel" id="panel-laporan" aria-labelledby="tab-laporan" hidden>
+              <div class="device"><div class="device-bar" aria-hidden="true"><span></span><span></span><span></span><b>arsipdigital / laporan</b></div>
+                <img src="/about/laporan.webp" width="1440" height="900" loading="lazy" alt="Halaman laporan: rekap arsip per klasifikasi, unit, atau tahun dengan tombol ekspor" /></div>
+              <figcaption>Rekap per klasifikasi, unit, atau tahun.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Coba sendiri -->
+      <section class="about-section" id="coba" aria-labelledby="try-title">
+        <div class="about-wrap try-grid">
+          <div>
+            <div class="about-head text-start">
+              <span class="about-kicker">Coba sendiri</span>
+              <h2 id="try-title">Tiga langkah, tanpa mendaftar</h2>
+              <p>Akun demo dan kata sandinya ada di halaman masuk.</p>
+            </div>
+            <ol class="try-steps">
+              <li data-reveal><b>1</b><span>Buka halaman masuk</span></li>
+              <li data-reveal><b>2</b><span>Klik salah satu akun demo</span></li>
+              <li data-reveal><b>3</b><span>Ajukan pinjam sebagai Staf, lalu setujui sebagai Arsiparis</span></li>
+            </ol>
+            <a class="btn btn-primary btn-lg" href="/"><i class="bi bi-play-fill me-1" aria-hidden="true"></i>Buka demo</a>
+          </div>
+          <figure class="phone" data-reveal>
+            <img src="/about/hp.webp" width="780" height="1688" loading="lazy" alt="ArsipDigital di layar HP: daftar arsip dengan filter dan kode arsip" />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="about-footer">
+      <div class="about-wrap about-footer-inner">
+        <p><i class="bi bi-info-circle me-1" aria-hidden="true"></i>Demo portofolio independen, bukan sistem resmi. Semua data sintetis.</p>
+        <nav aria-label="Tautan kaki">
+          <a href="/"><i class="bi bi-box-arrow-in-right me-1" aria-hidden="true"></i>Masuk</a>
+          <a href="https://github.com/asammanis89/arsipdigital" rel="noopener" target="_blank"><i class="bi bi-github me-1" aria-hidden="true"></i>GitHub</a>
+        </nav>
+      </div>
+    </footer>
+    <script type="module" src="/src/client/pages/tentang.ts"></script>
+  </body>
+</html>
