@@ -9,7 +9,7 @@
 
 Aplikasi web untuk mencatat arsip dan dokumen kantor: setiap berkas punya kode, riwayat versi, hak akses, dan catatan peminjaman.
 
-[**Coba demo langsung →**](https://arsipdigital-demo.space.fast/) &nbsp;·&nbsp; [Panduan pengguna](docs/USER_GUIDE.md) &nbsp;·&nbsp; [Dokumentasi teknis](#dokumentasi)
+[**Coba demo langsung →**](https://arsipdigital-demo.space.fast/) &nbsp;·&nbsp; [Tentang aplikasi](https://arsipdigital-demo.space.fast/tentang.html) &nbsp;·&nbsp; [Panduan pengguna](docs/USER_GUIDE.md) &nbsp;·&nbsp; [Dokumentasi teknis](#dokumentasi)
 
 ![Demo live](https://img.shields.io/badge/demo-live-1F4D3A?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1F4D3A?style=flat-square&logo=typescript&logoColor=white)
